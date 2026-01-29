@@ -30,10 +30,13 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 ### 📈 GitHub Ecosystem
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sajjudarji&show_icons=true&theme=tokyonight&hide_border=false" alt="Sahjanand's GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjudarji&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
+  <a href="https://github.com/sajjudarji">
+    <img src="https://github-readme-stats.vercel.app/api?username=sajjudarji&show_icons=true&theme=dark" alt="Sahjanand's GitHub Stats" />
+  </a>
+  <br/>
+  <a href="https://github.com/sajjudarji">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjudarji&layout=compact&theme=dark" alt="Top Languages" />
+  </a>
 </p>
 
 ---
@@ -69,5 +72,5 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=100&section=footer&text=Keep%20Coding%20%E2%9C%A8" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/render?type=distort&color=3B82F6&height=100&section=footer&text=Full%20Stack%20Developer&fontSize=35" alt="Footer" />
 </p>
