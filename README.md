@@ -14,6 +14,7 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 - 🛠️ Expert in **React.js**, **Node.js**, **Redux**, and **API Optimization**.
 - 🎓 Pursuing **MScIT** (University of Mumbai) | **BCA** (YCMOU) Graduate.
 - ⚡ **Full-Stack Goal**: Building seamless, user-centric applications that solve real-world problems.
+- 🌐 **Portfolio**: [sahjanand-darji.netlify.app](https://sahjanand-darji.netlify.app/)
 
 ---
 
@@ -30,13 +31,12 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 ### 📈 GitHub Ecosystem
 
 <p align="center">
-  <a href="https://github.com/sajjudarji">
-    <img src="https://github-readme-stats.vercel.app/api?username=sajjudarji&show_icons=true&theme=dark" alt="Sahjanand's GitHub Stats" />
-  </a>
-  <br/>
-  <a href="https://github.com/sajjudarji">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjudarji&layout=compact&theme=dark" alt="Top Languages" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=sajjudarji&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjudarji&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sajjudarji&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
@@ -63,14 +63,15 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 
 ### 📬 Let's Connect
 
-<p align="left">
-  <a href="mailto:sajudarji17@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/sahjanand"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/sajjudarji"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://sahjanand-darji.netlify.app/)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sajudarji17@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahjanand)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sajjudarji)
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=distort&color=3B82F6&height=100&section=footer&text=Full%20Stack%20Developer&fontSize=35" alt="Footer" />
+  <img src="https://img.shields.io/badge/Keep_Coding-✨-3B82F6?style=for-the-badge" alt="Footer Badge" />
+  <br/>
+  <b>Made with ❤️ by Sahjanand Darji </b>
 </p>
