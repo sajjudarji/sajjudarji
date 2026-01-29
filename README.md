@@ -31,8 +31,13 @@ I am a highly driven **Full Stack Developer** with **2+ years of professional ex
 ### 📈 GitHub Ecosystem
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sajjudarji&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajjudarji&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://komarev.com/ghpvc/?username=sajjudarji&color=3B82F6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/sajjudarji?style=for-the-badge&logo=github&color=3B82F6&logoColor=white&label=TOTAL+STARS" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/sajjudarji?style=for-the-badge&logo=github&color=3B82F6&logoColor=white&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/github/languages/count/sajjudarji/sajjudarji?style=for-the-badge&logo=github&color=3B82F6&logoColor=white&label=LANGUAGES" alt="Languages" />
 </p>
 
 <p align="center">
